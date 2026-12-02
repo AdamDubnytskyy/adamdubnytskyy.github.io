@@ -33,6 +33,7 @@ export const expertise = [
       { text: 'Autoscaling with Karpenter & KEDA', href: '' },
       { text: 'Multi-Architecture Clusters (AMD64 & ARM64)', href: '' },
       { text: 'EKS Add-ons & Platform Components', href: '' },
+      { text: 'Kubernetes Custom Controllers', href: '' },
     ] },
   { n: '06', title: 'Build a Secure Platform', text: '', items: [
       { text: 'Kubernetes & Container Security', href: '' },
