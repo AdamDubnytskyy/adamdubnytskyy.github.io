@@ -28,15 +28,20 @@ const latest = (await getCollection('blog', ({ data }) => !data.draft))
 
     <section id="expertise">
       <div class="head">
-        <div class="eyebrow">Expertise</div>
-        <h2>What I do</h2>
+        <h2>What I Do</h2>
       </div>
       <div class="grid">
         {expertise.map((e) => (
           <div class="card">
-            <div class="n">{e.n}</div>
             <h3>{e.title}</h3>
-            <p>{e.text}</p>
+            {e.text && <p>{e.text}</p>}
+            {e.items && (
+              <ul>
+                {e.items.map((i) => (
+                  <li>{i.href ? <a class="it" href={i.href}>{i.text}</a> : <span class="it">{i.text}</span>}</li>
+                ))}
+              </ul>
+            )}
           </div>
         ))}
       </div>

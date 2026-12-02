@@ -12,16 +12,35 @@ export const site = {
   // Calendar booking URL (Cal.com, Google Calendar appointment page...). Empty = link hidden.
   booking: '',
   // Google Analytics 4 Measurement ID, e.g. 'G-XXXXXXXXXX'. Empty = analytics and cookie banner disabled.
-  analyticsId: 'G-LPPQLB5V0C',
+  analyticsId: '',
 };
 
+// items[].href: add a page path (e.g. '/security/zero-trust') once that page exists; empty = not clickable yet.
 export const expertise = [
-  { n: '01', title: 'Platform Engineering', text: 'Product teams get Kubernetes namespaces and CI access on demand, without waiting on ops. Cloud-native services integrated into the cluster and upgraded safely.' },
-  { n: '02', title: 'DevOps & CI/CD', text: 'Fast, repeatable and secure releases: automated CI/CD and GitOps delivery that promotes changes across environments with Git as the audit trail (GitHub Actions, Argo CD, Kargo).' },
-  { n: '03', title: 'SRE & Observability', text: 'Know about problems before your users do. Metrics, logs and traces that make incidents faster to find and fix (Prometheus, Grafana, Loki, Tempo, OpenTelemetry).' },
-  { n: '04', title: 'Cloud & Infrastructure as Code', text: 'Reproducible AWS infrastructure defined as code, so environments stay consistent and reviewable. Autoscaling of workloads and nodes that matches capacity to demand and keeps compute costs down (Terraform, Karpenter, KEDA).' },
-  { n: '05', title: 'Kubernetes Operations', text: 'Production clusters that stay supported, stable and off paid extended support: Amazon EKS upgrades and Day-2 Operations.' },
-  { n: '06', title: 'Security', text: 'Secure by default: no long-lived cloud credentials, least-privilege access with IAM and Kubernetes RBAC, and network isolation between workloads. Minimal distroless container images shrink the attack surface and cut CVE scanner noise (OIDC, IAM, Kubernetes RBAC, Cilium, Distroless).' },
+  { n: '02', title: 'CloudOps & CI/CD', text: '', items: [
+      { text: 'GitOps', href: '' },
+      { text: 'GitHub Actions', href: '' },
+      { text: 'Infrastructure as Code (Terraform)', href: '' },
+    ] },
+  { n: '03', title: 'SRE & Observability', text: '', items: [
+      { text: 'Metrics, Logs & Traces', href: '' },
+      { text: 'Dashboards & Alerting', href: '' },
+      { text: 'OpenTelemetry Instrumentation', href: '' },
+      { text: 'Incident Response & Reliability', href: '' },
+    ] },
+  { n: '05', title: 'Kubernetes Operations', text: '', items: [
+      { text: 'Cluster Upgrades', href: '' },
+      { text: 'Autoscaling with Karpenter & KEDA', href: '' },
+      { text: 'Multi-Architecture Clusters (AMD64 & ARM64)', href: '' },
+      { text: 'EKS Add-ons & Platform Components', href: '' },
+    ] },
+  { n: '06', title: 'Build a Secure Platform', text: '', items: [
+      { text: 'Kubernetes & Container Security', href: '' },
+      { text: 'Platform Engineering', href: '' },
+      { text: 'DevOps & Secure Deployment', href: '' },
+      { text: 'Zero Trust', href: '' },
+      { text: 'Software Supply Chain Security', href: '' },
+    ] },
 ];
 
 export type PackageGroup = { label?: string; points: string[] };
