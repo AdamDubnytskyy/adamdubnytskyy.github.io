@@ -13,6 +13,8 @@ export const site = {
   booking: '',
   // Google Analytics 4 Measurement ID, e.g. 'G-XXXXXXXXXX'. Empty = analytics and cookie banner disabled.
   analyticsId: '',
+  // Google Search Console HTML tag: paste only the content value, e.g. 'abc123...'. Empty = no tag.
+  googleVerification: '',
 };
 
 // items[].href: add a page path (e.g. '/security/zero-trust') once that page exists; empty = not clickable yet.

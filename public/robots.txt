@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adamdubnytskyy.github.io/sitemap-index.xml
