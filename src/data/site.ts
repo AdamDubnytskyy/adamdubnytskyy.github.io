@@ -2,9 +2,9 @@
 
 export const site = {
   name: 'Oleh Adam Dubnytskyy',
-  title: 'Oleh Adam Dubnytskyy — Platform Engineering, DevOps, SRE',
+  title: 'Oleh Adam Dubnytskyy — Platform Engineering, DevSecOps, SRE',
   description:
-    'Platform engineering, DevOps and SRE consultant in Lviv, Ukraine. Amazon EKS upgrades, Kubernetes operations, secure CI/CD and GitOps, Terraform on AWS.',
+    'Platform engineering, DevSecOps and SRE consultant in Lviv, Ukraine. Kubernetes on AWS, GCP and K3s: upgrades, operations, secure CI/CD, GitOps, Terraform.',
   url: 'https://adamdubnytskyy.github.io',
   email: 'adam.dubnytskyy@gmail.com',
   linkedin: 'https://www.linkedin.com/in/oleh-adam-dubnytskyy/',
@@ -40,7 +40,7 @@ export const expertise = [
   { n: '06', title: 'Build a Secure Platform', text: '', items: [
       { text: 'Kubernetes & Container Security', href: '' },
       { text: 'Platform Engineering', href: '' },
-      { text: 'DevOps & Secure Deployment', href: '' },
+      { text: 'DevSecOps & Secure Deployment', href: '' },
       { text: 'Zero Trust', href: '' },
       { text: 'Software Supply Chain Security', href: '' },
     ] },
